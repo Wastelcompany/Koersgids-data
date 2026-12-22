@@ -1,0 +1,1027 @@
+{
+ "schema": 1,
+ "updated": "2026-12-22",
+ "season": "wegseizoen 2027 en veldritseizoen 2026-27",
+ "races": [
+ {
+  "id": "plage-cross-2026-12-22",
+  "name": "Plage Cross",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "disc": "veld",
+  "cat": "x2o",
+  "gender": "mv",
+  "loc": "Hofstade, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "azencross-2026-12-23",
+  "name": "Azencross",
+  "start": "2026-12-23",
+  "end": "2026-12-23",
+  "disc": "veld",
+  "cat": "x2o",
+  "gender": "mv",
+  "loc": "Loenhout, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "gp-eric-de-vlaeminck-2026-12-25",
+  "name": "GP Eric De Vlaeminck",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
+  "disc": "veld",
+  "cat": "sp",
+  "gender": "mv",
+  "loc": "Heusden-Zolder, België",
+  "where": [
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland via HBO Max."
+ },
+ {
+  "id": "wereldbeker-gavere-2026-12-26",
+  "name": "Wereldbeker Gavere",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
+  "disc": "veld",
+  "cat": "wb",
+  "gender": "mv",
+  "loc": "Gavere, België",
+  "starts": [{"at": "2026-12-26T13:40", "label": "vrouwen"}, {"at": "2026-12-26T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "nos", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza en de NOS; ook op Eurosport 1 en HBO Max."
+ },
+ {
+  "id": "wereldbeker-namen-2026-12-27",
+  "name": "Wereldbeker Namen",
+  "start": "2026-12-27",
+  "end": "2026-12-27",
+  "disc": "veld",
+  "cat": "wb",
+  "gender": "mv",
+  "loc": "Namen, België",
+  "starts": [{"at": "2026-12-27T13:40", "label": "vrouwen"}, {"at": "2026-12-27T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10",
+  "where": [
+    {"svc": "nos", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Niet live bij Sporza. In België alleen betaald (Play Sports, Pickx+). In Nederland live bij de NOS, Eurosport 1 en HBO Max."
+ },
+ {
+  "id": "wereldbeker-besancon-2026-12-29",
+  "name": "Wereldbeker Besançon",
+  "start": "2026-12-29",
+  "end": "2026-12-29",
+  "disc": "veld",
+  "cat": "wb",
+  "gender": "mv",
+  "loc": "Besançon, Frankrijk",
+  "starts": [{"at": "2026-12-29T13:40", "label": "vrouwen"}, {"at": "2026-12-29T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "nos", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza en de NOS; ook op Eurosport 1 en HBO Max."
+ },
+ {
+  "id": "superprestige-diegem-2026-12-30",
+  "name": "Superprestige Diegem",
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "disc": "veld",
+  "cat": "sp",
+  "gender": "mv",
+  "loc": "Diegem, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "gp-sven-nys-2027-01-01",
+  "name": "GP Sven Nys",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "disc": "veld",
+  "cat": "x2o",
+  "gender": "mv",
+  "loc": "Baal, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "superprestige-gullegem-2027-01-02",
+  "name": "Superprestige Gullegem",
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "disc": "veld",
+  "cat": "sp",
+  "gender": "mv",
+  "loc": "Gullegem, België",
+  "where": [
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland via HBO Max."
+ },
+ {
+  "id": "wereldbeker-zonhoven-2027-01-03",
+  "name": "Wereldbeker Zonhoven",
+  "start": "2027-01-03",
+  "end": "2027-01-03",
+  "disc": "veld",
+  "cat": "wb",
+  "gender": "mv",
+  "loc": "Zonhoven, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza. In Nederland verwacht bij de NOS en HBO Max."
+ },
+ {
+  "id": "bk-veldrijden-2027-01-09",
+  "name": "BK veldrijden",
+  "start": "2027-01-09",
+  "end": "2027-01-10",
+  "disc": "veld",
+  "cat": "kamp",
+  "gender": "mv",
+  "loc": "Bilzen-Hoeselt, België",
+  "timeText": "elite op zondag 10 jan",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Alleen bij Sporza (VRT 1, VRT MAX). De elitewedstrijden zijn op zondag 10 januari."
+ },
+ {
+  "id": "nk-veldrijden-2027-01-10",
+  "name": "NK veldrijden",
+  "start": "2027-01-10",
+  "end": "2027-01-10",
+  "disc": "veld",
+  "cat": "kamp",
+  "gender": "mv",
+  "loc": "Gemert-Bakel, Nederland",
+  "where": [
+    {"svc": "nos", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Zenders nog niet bekend."
+ },
+ {
+  "id": "sylvain-lust-cross-2027-01-11",
+  "name": "Sylvain Lust Cross",
+  "start": "2027-01-11",
+  "end": "2027-01-11",
+  "disc": "veld",
+  "cat": "ov",
+  "label": "Losse cross",
+  "gender": "mv",
+  "loc": "Otegem, België",
+  "where": [
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Niet live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "wereldbeker-benidorm-2027-01-17",
+  "name": "Wereldbeker Benidorm",
+  "start": "2027-01-17",
+  "end": "2027-01-17",
+  "disc": "veld",
+  "cat": "wb",
+  "gender": "mv",
+  "loc": "Benidorm, Spanje",
+  "where": [
+    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland verwacht bij de NOS en HBO Max."
+ },
+ {
+  "id": "tour-down-under-2027-01-19",
+  "name": "Tour Down Under",
+  "start": "2027-01-19",
+  "end": "2027-01-24",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Australië",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "wereldbeker-hamme-2027-01-23",
+  "name": "Wereldbeker Hamme",
+  "start": "2027-01-23",
+  "end": "2027-01-23",
+  "disc": "veld",
+  "cat": "wb",
+  "gender": "mv",
+  "loc": "Hamme, België",
+  "where": [
+    {"svc": "sporza", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "nos", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Volgens de zenderlijsten bij Sporza; Nederland nog niet bekend."
+ },
+ {
+  "id": "wereldbeker-hoogerheide-2027-01-24",
+  "name": "Wereldbeker Hoogerheide",
+  "start": "2027-01-24",
+  "end": "2027-01-24",
+  "disc": "veld",
+  "cat": "wb",
+  "gender": "mv",
+  "loc": "Hoogerheide, Nederland",
+  "where": [
+    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland verwacht bij de NOS en HBO Max."
+ },
+ {
+  "id": "wk-veldrijden-2027-01-29",
+  "name": "WK veldrijden",
+  "start": "2027-01-29",
+  "end": "2027-01-31",
+  "disc": "veld",
+  "cat": "kamp",
+  "gender": "mv",
+  "loc": "Oostende, België",
+  "kind": "wk",
+  "starts": [{"at": "2027-01-30T15:10", "label": "elite vrouwen"}, {"at": "2027-01-31T15:10", "label": "elite mannen"}],
+  "timeText": "elite vrouwen za 15:10 · elite mannen zo 15:10",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Vrijdag 29 januari is de gemengde estafette (12:35). Live bij Sporza; in Nederland verwacht bij HBO Max en de NOS."
+ },
+ {
+  "id": "cadel-evans-great-ocean-road-race-2027-01-31",
+  "name": "Cadel Evans Great Ocean Road Race",
+  "start": "2027-01-31",
+  "end": "2027-01-31",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Australië",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "parkcross-2027-02-03",
+  "name": "Parkcross",
+  "start": "2027-02-03",
+  "end": "2027-02-03",
+  "disc": "veld",
+  "cat": "ov",
+  "label": "HG Cross",
+  "gender": "mv",
+  "loc": "Maldegem, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "krawatencross-2027-02-07",
+  "name": "Krawatencross",
+  "start": "2027-02-07",
+  "end": "2027-02-07",
+  "disc": "veld",
+  "cat": "x2o",
+  "gender": "mv",
+  "loc": "Lille, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "waaslandcross-2027-02-13",
+  "name": "Waaslandcross",
+  "start": "2027-02-13",
+  "end": "2027-02-13",
+  "disc": "veld",
+  "cat": "ov",
+  "label": "HG Cross",
+  "gender": "mv",
+  "loc": "Sint-Niklaas, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "brussels-universities-cyclocross-2027-02-14",
+  "name": "Brussels Universities Cyclocross",
+  "start": "2027-02-14",
+  "end": "2027-02-14",
+  "disc": "veld",
+  "cat": "x2o",
+  "gender": "mv",
+  "loc": "Brussel, België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Live bij Sporza; in Nederland via HBO Max."
+ },
+ {
+  "id": "uae-tour-2027-02-15",
+  "name": "UAE Tour",
+  "start": "2027-02-15",
+  "end": "2027-02-21",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Verenigde Arabische Emiraten",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "internationale-sluitingsprijs-2027-02-21",
+  "name": "Internationale Sluitingsprijs",
+  "start": "2027-02-21",
+  "end": "2027-02-21",
+  "disc": "veld",
+  "cat": "ov",
+  "label": "Losse cross",
+  "gender": "mv",
+  "loc": "Oostmalle, België",
+  "where": [
+    {"svc": "sporza", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "hbo", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+  ],
+  "note": "Zenders nog niet bekend."
+ },
+ {
+  "id": "omloop-het-nieuwsblad-2027-02-27",
+  "name": "Omloop Het Nieuwsblad",
+  "start": "2027-02-27",
+  "end": "2027-02-27",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "mv",
+  "loc": "België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Flanders Classics zit tot 2031 bij VRT/Sporza."
+ },
+ {
+  "id": "kuurne-brussel-kuurne-2027-02-28",
+  "name": "Kuurne–Brussel–Kuurne",
+  "start": "2027-02-28",
+  "end": "2027-02-28",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "rtbf", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Flanders Classics zit tot 2031 bij VRT/Sporza. In 2026 ook op RTBF La Une."
+ },
+ {
+  "id": "strade-bianche-2027-03-06",
+  "name": "Strade Bianche",
+  "start": "2027-03-06",
+  "end": "2027-03-06",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Italië",
+  "where": [
+    {"svc": "rtl", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "In 2026 gratis bij RTL tvi (BE). Bij Sporza niet bevestigd."
+ },
+ {
+  "id": "parijs-nice-2027-03-07",
+  "name": "Parijs–Nice",
+  "start": "2027-03-07",
+  "end": "2027-03-14",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Frankrijk",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "rtbf", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "ftv", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "In 2026 live op VRT 1 en VRT MAX."
+ },
+ {
+  "id": "tirreno-adriatico-2027-03-08",
+  "name": "Tirreno–Adriatico",
+  "start": "2027-03-08",
+  "end": "2027-03-14",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Italië",
+  "where": [
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "In 2026 op de Eurosport-kanalen."
+ },
+ {
+  "id": "milano-sanremo-2027-03-20",
+  "name": "Milano–Sanremo",
+  "start": "2027-03-20",
+  "end": "2027-03-20",
+  "disc": "weg",
+  "cat": "monument",
+  "gender": "m",
+  "loc": "Italië",
+  "where": [
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "In 2026 op Eurosport. Bij Sporza niet bevestigd."
+ },
+ {
+  "id": "volta-a-catalunya-2027-03-22",
+  "name": "Volta a Catalunya",
+  "start": "2027-03-22",
+  "end": "2027-03-28",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Spanje",
+  "unsure": true,
+  "where": [
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "classic-brugge-de-panne-2027-03-24",
+  "name": "Classic Brugge–De Panne",
+  "start": "2027-03-24",
+  "end": "2027-03-24",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "België",
+  "unsure": true,
+  "where": [
+    {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Flanders Classics, dus Sporza verwacht."
+ },
+ {
+  "id": "e3-saxo-classic-2027-03-26",
+  "name": "E3 Saxo Classic",
+  "start": "2027-03-26",
+  "end": "2027-03-26",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "België",
+  "unsure": true,
+  "where": [
+    {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Flanders Classics. In 2026 stond hij ook bij Eurosport; Sporza-uitzending niet bevestigd."
+ },
+ {
+  "id": "gent-wevelgem-2027-03-28",
+  "name": "Gent–Wevelgem",
+  "start": "2027-03-28",
+  "end": "2027-03-28",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "België",
+  "unsure": true,
+  "where": [
+    {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Flanders Classics, dus Sporza verwacht."
+ },
+ {
+  "id": "dwars-door-vlaanderen-2027-03-31",
+  "name": "Dwars door Vlaanderen",
+  "start": "2027-03-31",
+  "end": "2027-03-31",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "België",
+  "unsure": true,
+  "where": [
+    {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Flanders Classics. In 2026 ook op Eurosport."
+ },
+ {
+  "id": "ronde-van-vlaanderen-2027-04-04",
+  "name": "Ronde van Vlaanderen",
+  "start": "2027-04-04",
+  "end": "2027-04-04",
+  "disc": "weg",
+  "cat": "monument",
+  "gender": "mv",
+  "loc": "België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "In 2026 live van start tot finish bij Sporza; ook bij NOS."
+ },
+ {
+  "id": "ronde-van-het-baskenland-2027-04-05",
+  "name": "Ronde van het Baskenland",
+  "start": "2027-04-05",
+  "end": "2027-04-10",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Spanje",
+  "unsure": true,
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "parijs-roubaix-2027-04-11",
+  "name": "Parijs–Roubaix",
+  "start": "2027-04-11",
+  "end": "2027-04-11",
+  "disc": "weg",
+  "cat": "monument",
+  "gender": "m",
+  "loc": "Frankrijk",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Sporza heeft langlopende ASO-rechten."
+ },
+ {
+  "id": "amstel-gold-race-2027-04-18",
+  "name": "Amstel Gold Race",
+  "start": "2027-04-18",
+  "end": "2027-04-18",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Nederland",
+  "unsure": true,
+  "where": [
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "waalse-pijl-2027-04-21",
+  "name": "Waalse Pijl",
+  "start": "2027-04-21",
+  "end": "2027-04-21",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "mv",
+  "loc": "België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "NOS heeft hem in 2026 geschrapt."
+ },
+ {
+  "id": "luik-bastenaken-luik-2027-04-25",
+  "name": "Luik–Bastenaken–Luik",
+  "start": "2027-04-25",
+  "end": "2027-04-25",
+  "disc": "weg",
+  "cat": "monument",
+  "gender": "mv",
+  "loc": "België",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "ronde-van-romandie-2027-04-27",
+  "name": "Ronde van Romandië",
+  "start": "2027-04-27",
+  "end": "2027-05-02",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Zwitserland",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "eschborn-frankfurt-2027-05-02",
+  "name": "Eschborn–Frankfurt",
+  "start": "2027-05-02",
+  "end": "2027-05-02",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Duitsland",
+  "where": [
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "giro-d-italia-2027-05-08",
+  "name": "Giro d'Italia",
+  "start": "2027-05-08",
+  "end": "2027-05-30",
+  "disc": "weg",
+  "cat": "ronde",
+  "gender": "m",
+  "loc": "Trieste → Rome",
+  "kind": "giro",
+  "where": [
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Sinds 2026 geen VTM meer: in België en Nederland alleen Eurosport of HBO Max."
+ },
+ {
+  "id": "giro-d-italia-women-2027-05-29",
+  "name": "Giro d'Italia Women",
+  "start": "2027-05-29",
+  "end": "2027-06-06",
+  "disc": "weg",
+  "cat": "ronde",
+  "gender": "v",
+  "loc": "Italië",
+  "kind": "giro",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "tour-auvergne-rhone-alpes-2027-06-06",
+  "name": "Tour Auvergne-Rhône-Alpes",
+  "start": "2027-06-06",
+  "end": "2027-06-13",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Frankrijk",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Voorheen het Critérium du Dauphiné."
+ },
+ {
+  "id": "copenhagen-sprint-2027-06-13",
+  "name": "Copenhagen Sprint",
+  "start": "2027-06-13",
+  "end": "2027-06-13",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Denemarken",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "ronde-van-zwitserland-2027-06-16",
+  "name": "Ronde van Zwitserland",
+  "start": "2027-06-16",
+  "end": "2027-06-20",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Zwitserland",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "tour-de-france-2027-07-02",
+  "name": "Tour de France",
+  "start": "2027-07-02",
+  "end": "2027-07-25",
+  "disc": "weg",
+  "cat": "ronde",
+  "gender": "m",
+  "loc": "Start in Edinburgh",
+  "kind": "tour",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "ard", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Grand Départ in Schotland, rustdag op 5 juli. In 2026 ook op ARD."
+ },
+ {
+  "id": "tour-de-france-femmes-2027-07-30",
+  "name": "Tour de France Femmes",
+  "start": "2027-07-30",
+  "end": "2027-08-07",
+  "disc": "weg",
+  "cat": "ronde",
+  "gender": "v",
+  "loc": "Frankrijk",
+  "kind": "tour",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "clasica-san-sebastian-2027-07-31",
+  "name": "Clásica San Sebastián",
+  "start": "2027-07-31",
+  "end": "2027-07-31",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Spanje",
+  "where": [
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "ronde-van-polen-2027-08-02",
+  "name": "Ronde van Polen",
+  "start": "2027-08-02",
+  "end": "2027-08-08",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "Polen",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "hamburg-cyclassics-2027-08-15",
+  "name": "Hamburg Cyclassics",
+  "start": "2027-08-15",
+  "end": "2027-08-15",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Duitsland",
+  "where": [
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "renewi-tour-2027-08-18",
+  "name": "Renewi Tour",
+  "start": "2027-08-18",
+  "end": "2027-08-22",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "België en Nederland",
+  "where": [
+    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "bretagne-classic-2027-08-22",
+  "name": "Bretagne Classic",
+  "start": "2027-08-22",
+  "end": "2027-08-22",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Frankrijk",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "wk-wegrit-mannen-2027-08-29",
+  "name": "WK wegrit mannen",
+  "start": "2027-08-29",
+  "end": "2027-08-29",
+  "disc": "weg",
+  "cat": "wk",
+  "gender": "m",
+  "loc": "Sallanches, Haute-Savoie",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Sporza heeft de WK-rechten tot 2031."
+ },
+ {
+  "id": "wk-tijdrit-elite-2027-09-01",
+  "name": "WK tijdrit (elite)",
+  "start": "2027-09-01",
+  "end": "2027-09-01",
+  "disc": "weg",
+  "cat": "wk",
+  "gender": "m",
+  "loc": "Haute-Savoie",
+  "unsure": true,
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Datum uit de WK-planning; het programma per categorie volgt."
+ },
+ {
+  "id": "vuelta-a-espana-2027-09-04",
+  "name": "Vuelta a España",
+  "start": "2027-09-04",
+  "end": "2027-09-26",
+  "disc": "weg",
+  "cat": "ronde",
+  "gender": "m",
+  "loc": "Santiago de Compostela → Madrid",
+  "kind": "vuelta",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "NOS toont de Vuelta sinds 2026 niet meer. In 2026 wel gratis op Joyn."
+ },
+ {
+  "id": "wk-wegrit-vrouwen-2027-09-05",
+  "name": "WK wegrit vrouwen",
+  "start": "2027-09-05",
+  "end": "2027-09-05",
+  "disc": "weg",
+  "cat": "wk",
+  "gender": "v",
+  "loc": "Haute-Savoie",
+  "where": [
+    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ],
+  "note": "Sporza heeft de WK-rechten tot 2031."
+ },
+ {
+  "id": "gp-quebec-2027-09-10",
+  "name": "GP Québec",
+  "start": "2027-09-10",
+  "end": "2027-09-10",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Canada",
+  "unsure": true,
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "gp-montreal-2027-09-12",
+  "name": "GP Montréal",
+  "start": "2027-09-12",
+  "end": "2027-09-12",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "m",
+  "loc": "Canada",
+  "unsure": true,
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "vuelta-femenina-2027-10-03",
+  "name": "Vuelta Femenina",
+  "start": "2027-10-03",
+  "end": "2027-10-10",
+  "disc": "weg",
+  "cat": "ronde",
+  "gender": "v",
+  "loc": "Spanje",
+  "kind": "vuelta",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "il-lombardia-2027-10-09",
+  "name": "Il Lombardia",
+  "start": "2027-10-09",
+  "end": "2027-10-09",
+  "disc": "weg",
+  "cat": "monument",
+  "gender": "m",
+  "loc": "Italië",
+  "where": [
+    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "tour-of-guangxi-2027-10-12",
+  "name": "Tour of Guangxi",
+  "start": "2027-10-12",
+  "end": "2027-10-17",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "m",
+  "loc": "China",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ }
+ ]
+}

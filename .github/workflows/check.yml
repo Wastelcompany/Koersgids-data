@@ -1,0 +1,14 @@
+name: Controleer koersgids.json
+
+on:
+  push:
+    paths: ["koersgids.json", "tools/**"]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - name: Controleer schema, datums en statussen
+        run: python3 tools/check.py koersgids.json
