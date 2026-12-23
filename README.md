@@ -42,3 +42,13 @@ erbij komt of verdwijnt, of als een datum of starttijd verandert.
 1. Pas `koersgids.json` aan en houd de koersen op volgorde van `start`.
 2. `python3 tools/format.py` zet de opmaak recht, `python3 tools/check.py` controleert het bestand.
 3. Push naar `main`. De controle draait dan ook in GitHub Actions.
+
+## Wielernieuws
+
+`wielernieuws.xml` is de berichtenlijst voor de tab Wielernieuws in Katern: elke avond een bericht met
+uitslagen en kort wielernieuws, door Claude samengevat met links naar de artikelen. De app haalt het op via
+`https://raw.githubusercontent.com/Wastelcompany/koersgids-data/main/wielernieuws.xml`.
+
+Niet met de hand aanpassen: maak `bericht.json` (opbouw bovenin `tools/wielernieuws.py`) en draai
+`python3 tools/wielernieuws.py add bericht.json`. Ook dit bestand is openbaar: niets persoonlijks.
+
