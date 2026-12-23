@@ -45,9 +45,11 @@ erbij komt of verdwijnt, of als een datum of starttijd verandert.
 
 ## Wielernieuws
 
-`wielernieuws.xml` is de berichtenlijst voor de tab Wielernieuws in Katern: elke avond een bericht met
+`wielernieuws.xml` is de berichtenlijst voor het blok Wielernieuws in Katern: elke avond een bericht met
 uitslagen en kort wielernieuws, door Claude samengevat met links naar de artikelen. De app haalt het op via
 `https://raw.githubusercontent.com/Wastelcompany/koersgids-data/main/wielernieuws.xml`.
+
+Wat al eens gedeeld is, komt niet opnieuw; het script weigert een herhaalde nieuwslink of uitslagkop.
 
 Niet met de hand aanpassen: maak `bericht.json` (opbouw bovenin `tools/wielernieuws.py`) en draai
 `python3 tools/wielernieuws.py add bericht.json`. Ook dit bestand is openbaar: niets persoonlijks.

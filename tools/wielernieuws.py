@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maakt en controleert wielernieuws.xml, de berichtenlijst voor de tab Wielernieuws in Katern.
+"""Maakt en controleert wielernieuws.xml, de berichtenlijst voor het blok Wielernieuws in Katern.
 
 Gebruik:
   python3 tools/wielernieuws.py add bericht.json   # zet het bericht van een dag erin en controleert
@@ -20,7 +20,8 @@ bericht.json (alles in het Nederlands, in eigen woorden):
   ]
 }
 
-Per dag is er een bericht: nog eens toevoegen op dezelfde datum vervangt het. De laatste 14 blijven staan.
+Nog eens toevoegen op dezelfde datum geeft een apart bericht (aanvulling); er wordt niets vervangen.
+Een nieuwslink of uitslagkop die al in een bericht staat, wordt geweigerd. De laatste 14 berichten blijven staan.
 Een bericht krijgt geen <link>, zodat Katern er geen webpagina overheen haalt.
 """
 import datetime
@@ -65,8 +66,10 @@ def a(url, tekst):
     return f'<a href="{html.escape(url)}">{html.escape(tekst)}</a>'
 
 
-def inhoud(bericht):
+def inhoud(bericht, eerder):
     koppen = set()
+    gedeelde_links = set(re.findall(r'href="([^"]+)"', eerder))
+    gedeelde_koppen = {k.lower() for k in re.findall(r"<h3>(.*?)</h3>", eerder)}
 
     def kop(waarde, naam):
         waarde = veld(waarde, naam, 120)
@@ -92,6 +95,8 @@ def inhoud(bericht):
             fout(f"{p}.regels moet 1 tot 10 regels hebben")
         lijst = "<br>".join(html.escape(veld(r, f"{p}.regels", 100)) for r in regels)
         bron = veld(u.get("bron"), f"{p}.bron", 60)
+        if html.escape(veld(u.get("kop"), f"{p}.kop", 120)).lower() in gedeelde_koppen:
+            fout(f"{p}: de uitslag '{u['kop']}' is al eerder gedeeld, haal hem weg")
         delen.append(f"<h3>{kop(u.get('kop'), p + '.kop')}</h3>"
                      f"<p>{lijst}<br>{a(link(u.get('url'), p + '.url'), 'Bron: ' + bron)}</p>")
     if nieuws:
@@ -99,6 +104,8 @@ def inhoud(bericht):
     for i, n in enumerate(nieuws):
         p = f"nieuws[{i}]"
         bron = veld(n.get("bron"), f"{p}.bron", 60)
+        if html.escape(link(n.get("url"), f"{p}.url")) in gedeelde_links:
+            fout(f"{p}: {n['url']} is al eerder gedeeld, haal dit bericht weg")
         delen.append(f"<h3>{kop(n.get('kop'), p + '.kop')}</h3>"
                      f"<p>{html.escape(veld(n.get('tekst'), p + '.tekst', 500))}<br>"
                      f"{a(link(n.get('url'), p + '.url'), 'Lees volledig bij ' + bron)}</p>")
@@ -106,7 +113,7 @@ def inhoud(bericht):
 
 
 def lees():
-    """Geeft {datum: (tijdstip, titel, html)} van wat er al staat."""
+    """Geeft {sleutel: (tijdstip, titel, html)} van wat er al staat; de sleutel is de datum, soms met achtervoegsel."""
     if not BESTAND.exists():
         return {}
     berichten = {}
@@ -121,7 +128,7 @@ def lees():
 
 
 def schrijf(berichten):
-    datums = sorted(berichten, reverse=True)[:BEWAAR]
+    datums = sorted(berichten, key=lambda k: berichten[k][0], reverse=True)[:BEWAAR]
     regels = [
         '<?xml version="1.0" encoding="utf-8"?>',
         f'<feed xmlns="{ATOM}">',
@@ -155,7 +162,7 @@ def controleer():
     if len(set(ids)) != len(ids):
         fout("dubbele berichten")
     for entry, ident in zip(entries, ids):
-        if not re.fullmatch(r"wielernieuws-\d{4}-\d{2}-\d{2}(-proef)?", ident):
+        if not re.fullmatch(r"wielernieuws-\d{4}-\d{2}-\d{2}(-proef|-\d+)?", ident):
             fout(f"onverwacht id {ident}")
         if entry.find(f"{{{ATOM}}}link") is not None:
             fout(f"{ident} heeft een link")
@@ -176,7 +183,14 @@ def main():
         tijdstip = datetime.datetime.combine(dag, uur, TZ).isoformat(timespec="seconds")
         titel = f"{DAGEN[dag.weekday()].capitalize()} {dag.day} {MAANDEN[dag.month - 1]}"
         berichten = lees()
-        berichten[dag.isoformat()] = (tijdstip, titel, inhoud(bericht))
+        sleutel, volgnummer = dag.isoformat(), 1
+        while sleutel in berichten:
+            volgnummer += 1
+            sleutel = f"{dag.isoformat()}-{volgnummer}"
+        if volgnummer > 1:
+            titel += ", aanvulling"
+        eerder = "".join(tekst for _, _, tekst in berichten.values())
+        berichten[sleutel] = (tijdstip, titel, inhoud(bericht, eerder))
         schrijf(berichten)
         controleer()
     elif sys.argv[1:] == ["check"]:
