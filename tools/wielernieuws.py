@@ -155,7 +155,7 @@ def controleer():
     if len(set(ids)) != len(ids):
         fout("dubbele berichten")
     for entry, ident in zip(entries, ids):
-        if not re.fullmatch(r"wielernieuws-\d{4}-\d{2}-\d{2}", ident):
+        if not re.fullmatch(r"wielernieuws-\d{4}-\d{2}-\d{2}(-proef)?", ident):
             fout(f"onverwacht id {ident}")
         if entry.find(f"{{{ATOM}}}link") is not None:
             fout(f"{ident} heeft een link")
@@ -174,7 +174,7 @@ def main():
         except (TypeError, ValueError):
             fout("datum (jjjj-mm-dd) of tijd (uu:mm) klopt niet")
         tijdstip = datetime.datetime.combine(dag, uur, TZ).isoformat(timespec="seconds")
-        titel = f"Wielernieuws · {DAGEN[dag.weekday()]} {dag.day} {MAANDEN[dag.month - 1]}"
+        titel = f"{DAGEN[dag.weekday()].capitalize()} {dag.day} {MAANDEN[dag.month - 1]}"
         berichten = lees()
         berichten[dag.isoformat()] = (tijdstip, titel, inhoud(bericht))
         schrijf(berichten)
