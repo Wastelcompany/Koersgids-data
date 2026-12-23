@@ -19,6 +19,7 @@ en valt terug op de kopie die in de app zit.
 | `label` | eigen soortnaam voor de kaart, bijvoorbeeld "HG Cross" |
 | `gender` | `m`, `v` of `mv` |
 | `starts` | optioneel: `[{"at": "2026-12-26T15:10", "label": "mannen"}]`, lokale tijd in Nederland. Hiermee plant de app de melding vlak voor de start. |
+| `rest` | optioneel: rustdagen van een etappekoers, `["2027-07-05"]`. Op die dagen komt geen melding. |
 | `timeText` | tekst bij de koers als er geen vaste tijd is |
 | `where` | de uitzendingen, zie hieronder |
 | `note` | toelichting |

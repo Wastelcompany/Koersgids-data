@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "season": "wegseizoen 2027 en veldritseizoen 2026-27",
  "races": [
  {
@@ -31,7 +31,9 @@
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza; in Nederland via HBO Max."
+  "note": "Live bij Sporza; in Nederland via HBO Max.",
+  "starts": [{"at": "2026-12-23T13:45", "label": "vrouwen"}, {"at": "2026-12-23T15:00", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:00"
  },
  {
   "id": "gp-eric-de-vlaeminck-2026-12-25",
@@ -45,7 +47,9 @@
   "where": [
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland via HBO Max."
+  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland via HBO Max.",
+  "starts": [{"at": "2026-12-25T13:40", "label": "vrouwen"}, {"at": "2026-12-25T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10"
  },
  {
   "id": "wereldbeker-gavere-2026-12-26",
@@ -116,7 +120,9 @@
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza; in Nederland via HBO Max."
+  "note": "Live bij Sporza; in Nederland via HBO Max.",
+  "starts": [{"at": "2026-12-30T18:30", "label": "vrouwen"}, {"at": "2026-12-30T20:00", "label": "mannen"}],
+  "timeText": "vrouwen 18:30 · mannen 20:00"
  },
  {
   "id": "gp-sven-nys-2027-01-01",
@@ -131,7 +137,9 @@
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza; in Nederland via HBO Max."
+  "note": "Live bij Sporza; in Nederland via HBO Max.",
+  "starts": [{"at": "2027-01-01T13:45", "label": "vrouwen"}, {"at": "2027-01-01T15:00", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:00"
  },
  {
   "id": "superprestige-gullegem-2027-01-02",
@@ -145,7 +153,9 @@
   "where": [
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland via HBO Max."
+  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland via HBO Max.",
+  "starts": [{"at": "2027-01-02T13:40", "label": "vrouwen"}, {"at": "2027-01-02T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10"
  },
  {
   "id": "wereldbeker-zonhoven-2027-01-03",
@@ -162,7 +172,9 @@
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza. In Nederland verwacht bij de NOS en HBO Max."
+  "note": "Live bij Sporza. In Nederland verwacht bij de NOS en HBO Max.",
+  "starts": [{"at": "2027-01-03T13:40", "label": "vrouwen"}, {"at": "2027-01-03T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10"
  },
  {
   "id": "bk-veldrijden-2027-01-09",
@@ -173,11 +185,12 @@
   "cat": "kamp",
   "gender": "mv",
   "loc": "Bilzen-Hoeselt, België",
-  "timeText": "elite op zondag 10 jan",
+  "timeText": "vrouwen za 15:00 · mannen zo 15:15",
   "where": [
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Alleen bij Sporza (VRT 1, VRT MAX). De elitewedstrijden zijn op zondag 10 januari."
+  "note": "Alleen bij Sporza (VRT 1, VRT MAX). Vrouwen elite zaterdag 9 januari, mannen elite zondag 10 januari.",
+  "starts": [{"at": "2027-01-09T15:00", "label": "vrouwen"}, {"at": "2027-01-10T15:15", "label": "mannen"}]
  },
  {
   "id": "nk-veldrijden-2027-01-10",
@@ -192,7 +205,9 @@
     {"svc": "nos", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Zenders nog niet bekend."
+  "note": "Zenders nog niet bekend.",
+  "starts": [{"at": "2027-01-10T13:30", "label": "vrouwen"}, {"at": "2027-01-10T15:15", "label": "mannen"}],
+  "timeText": "vrouwen 13:30 · mannen 15:15"
  },
  {
   "id": "sylvain-lust-cross-2027-01-11",
@@ -205,9 +220,11 @@
   "gender": "mv",
   "loc": "Otegem, België",
   "where": [
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "hbo", "st": "check", "src": "Kopstart meldt geen tv, eerdere bronnen HBO Max", "chk": "2026-12-23"}
   ],
-  "note": "Niet live bij Sporza; in Nederland via HBO Max."
+  "note": "Niet live bij Sporza. Onzeker of er ergens een uitzending is.",
+  "starts": [{"at": "2027-01-11T13:45", "label": "vrouwen"}, {"at": "2027-01-11T15:15", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:15"
  },
  {
   "id": "wereldbeker-benidorm-2027-01-17",
@@ -223,7 +240,9 @@
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland verwacht bij de NOS en HBO Max."
+  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland verwacht bij de NOS en HBO Max.",
+  "starts": [{"at": "2027-01-17T13:40", "label": "vrouwen"}, {"at": "2027-01-17T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10"
  },
  {
   "id": "tour-down-under-2027-01-19",
@@ -237,6 +256,20 @@
   "where": [
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "tour-down-under-vrouwen-2027-01-22",
+  "name": "Tour Down Under vrouwen",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "v",
+  "loc": "Australië",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
  {
@@ -254,7 +287,9 @@
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Volgens de zenderlijsten bij Sporza; Nederland nog niet bekend."
+  "note": "Volgens de zenderlijsten bij Sporza; Nederland nog niet bekend.",
+  "starts": [{"at": "2027-01-23T13:40", "label": "vrouwen"}, {"at": "2027-01-23T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10"
  },
  {
   "id": "wereldbeker-hoogerheide-2027-01-24",
@@ -270,7 +305,9 @@
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland verwacht bij de NOS en HBO Max."
+  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland verwacht bij de NOS en HBO Max.",
+  "starts": [{"at": "2027-01-24T13:40", "label": "vrouwen"}, {"at": "2027-01-24T15:10", "label": "mannen"}],
+  "timeText": "vrouwen 13:40 · mannen 15:10"
  },
  {
   "id": "wk-veldrijden-2027-01-29",
@@ -291,6 +328,20 @@
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
   "note": "Vrijdag 29 januari is de gemengde estafette (12:35). Live bij Sporza; in Nederland verwacht bij HBO Max en de NOS."
+ },
+ {
+  "id": "cadel-evans-vrouwen-2027-01-30",
+  "name": "Cadel Evans Great Ocean Road Race vrouwen",
+  "start": "2027-01-30",
+  "end": "2027-01-30",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "v",
+  "loc": "Australië",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
  },
  {
   "id": "cadel-evans-great-ocean-road-race-2027-01-31",
@@ -320,7 +371,23 @@
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza; in Nederland via HBO Max."
+  "note": "Live bij Sporza; in Nederland via HBO Max.",
+  "starts": [{"at": "2027-02-03T13:45", "label": "vrouwen"}, {"at": "2027-02-03T15:00", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:00"
+ },
+ {
+  "id": "uae-tour-vrouwen-2027-02-03",
+  "name": "UAE Tour vrouwen",
+  "start": "2027-02-03",
+  "end": "2027-02-06",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "v",
+  "loc": "Verenigde Arabische Emiraten",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
  },
  {
   "id": "krawatencross-2027-02-07",
@@ -335,7 +402,9 @@
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza; in Nederland via HBO Max."
+  "note": "Live bij Sporza; in Nederland via HBO Max.",
+  "starts": [{"at": "2027-02-07T13:45", "label": "vrouwen"}, {"at": "2027-02-07T15:00", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:00"
  },
  {
   "id": "waaslandcross-2027-02-13",
@@ -351,7 +420,9 @@
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza; in Nederland via HBO Max."
+  "note": "Live bij Sporza; in Nederland via HBO Max.",
+  "starts": [{"at": "2027-02-13T13:45", "label": "vrouwen"}, {"at": "2027-02-13T15:00", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:00"
  },
  {
   "id": "brussels-universities-cyclocross-2027-02-14",
@@ -366,7 +437,9 @@
     {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza; in Nederland via HBO Max."
+  "note": "Live bij Sporza; in Nederland via HBO Max.",
+  "starts": [{"at": "2027-02-14T13:45", "label": "vrouwen"}, {"at": "2027-02-14T15:00", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:00"
  },
  {
   "id": "uae-tour-2027-02-15",
@@ -396,7 +469,9 @@
     {"svc": "sporza", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
     {"svc": "hbo", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Zenders nog niet bekend."
+  "note": "Zenders nog niet bekend.",
+  "starts": [{"at": "2027-02-21T13:45", "label": "vrouwen"}, {"at": "2027-02-21T15:00", "label": "mannen"}],
+  "timeText": "vrouwen 13:45 · mannen 15:00"
  },
  {
   "id": "omloop-het-nieuwsblad-2027-02-27",
@@ -437,7 +512,7 @@
   "end": "2027-03-06",
   "disc": "weg",
   "cat": "klassieker",
-  "gender": "m",
+  "gender": "mv",
   "loc": "Italië",
   "where": [
     {"svc": "rtl", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
@@ -445,7 +520,7 @@
     {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "In 2026 gratis bij RTL tvi (BE). Bij Sporza niet bevestigd."
+  "note": "In 2026 gratis bij RTL tvi (BE). Bij Sporza niet bevestigd. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "parijs-nice-2027-03-07",
@@ -481,20 +556,34 @@
   "note": "In 2026 op de Eurosport-kanalen."
  },
  {
+  "id": "trofeo-alfredo-binda-2027-03-14",
+  "name": "Trofeo Alfredo Binda vrouwen",
+  "start": "2027-03-14",
+  "end": "2027-03-14",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "v",
+  "loc": "Italië",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
+ },
+ {
   "id": "milano-sanremo-2027-03-20",
   "name": "Milano–Sanremo",
   "start": "2027-03-20",
   "end": "2027-03-20",
   "disc": "weg",
   "cat": "monument",
-  "gender": "m",
+  "gender": "mv",
   "loc": "Italië",
   "where": [
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "In 2026 op Eurosport. Bij Sporza niet bevestigd."
+  "note": "In 2026 op Eurosport. Bij Sporza niet bevestigd. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "volta-a-catalunya-2027-03-22",
@@ -528,6 +617,21 @@
   "note": "Flanders Classics, dus Sporza verwacht."
  },
  {
+  "id": "classic-brugge-vrouwen-2027-03-25",
+  "name": "Ronde van Brugge vrouwen",
+  "start": "2027-03-25",
+  "end": "2027-03-25",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "v",
+  "loc": "België",
+  "where": [
+    {"svc": "sporza", "st": "verwacht", "src": "Flanders Classics, rechten bij VRT", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
+ },
+ {
   "id": "e3-saxo-classic-2027-03-26",
   "name": "E3 Saxo Classic",
   "start": "2027-03-26",
@@ -550,14 +654,14 @@
   "end": "2027-03-28",
   "disc": "weg",
   "cat": "klassieker",
-  "gender": "m",
+  "gender": "mv",
   "loc": "België",
   "unsure": true,
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "Flanders Classics, dus Sporza verwacht."
+  "note": "Flanders Classics, dus Sporza verwacht. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "dwars-door-vlaanderen-2027-03-31",
@@ -566,14 +670,14 @@
   "end": "2027-03-31",
   "disc": "weg",
   "cat": "klassieker",
-  "gender": "m",
+  "gender": "mv",
   "loc": "België",
   "unsure": true,
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "Flanders Classics. In 2026 ook op Eurosport."
+  "note": "Flanders Classics. In 2026 ook op Eurosport. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "ronde-van-vlaanderen-2027-04-04",
@@ -613,7 +717,7 @@
   "end": "2027-04-11",
   "disc": "weg",
   "cat": "monument",
-  "gender": "m",
+  "gender": "mv",
   "loc": "Frankrijk",
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
@@ -621,7 +725,7 @@
     {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "Sporza heeft langlopende ASO-rechten."
+  "note": "Sporza heeft langlopende ASO-rechten. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "amstel-gold-race-2027-04-18",
@@ -630,14 +734,15 @@
   "end": "2027-04-18",
   "disc": "weg",
   "cat": "klassieker",
-  "gender": "m",
+  "gender": "mv",
   "loc": "Nederland",
   "unsure": true,
   "where": [
     {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
-  ]
+  ],
+  "note": "Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "waalse-pijl-2027-04-21",
@@ -700,6 +805,20 @@
   ]
  },
  {
+  "id": "burgos-vrouwen-2027-05-06",
+  "name": "Vuelta a Burgos vrouwen",
+  "start": "2027-05-06",
+  "end": "2027-05-09",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "v",
+  "loc": "Spanje",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
+ },
+ {
   "id": "giro-d-italia-2027-05-08",
   "name": "Giro d'Italia",
   "start": "2027-05-08",
@@ -713,7 +832,22 @@
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "Sinds 2026 geen VTM meer: in België en Nederland alleen Eurosport of HBO Max."
+  "note": "Sinds 2026 geen VTM meer: in België en Nederland alleen Eurosport of HBO Max.",
+  "rest": ["2027-05-17", "2027-05-24"]
+ },
+ {
+  "id": "itzulia-vrouwen-2027-05-14",
+  "name": "Itzulia vrouwen",
+  "start": "2027-05-14",
+  "end": "2027-05-16",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "v",
+  "loc": "Spanje",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
  },
  {
   "id": "giro-d-italia-women-2027-05-29",
@@ -747,6 +881,20 @@
   "note": "Voorheen het Critérium du Dauphiné."
  },
  {
+  "id": "copenhagen-sprint-vrouwen-2027-06-12",
+  "name": "Copenhagen Sprint vrouwen",
+  "start": "2027-06-12",
+  "end": "2027-06-12",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "v",
+  "loc": "Denemarken",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
+ },
+ {
   "id": "copenhagen-sprint-2027-06-13",
   "name": "Copenhagen Sprint",
   "start": "2027-06-13",
@@ -767,12 +915,13 @@
   "end": "2027-06-20",
   "disc": "weg",
   "cat": "etappe",
-  "gender": "m",
+  "gender": "mv",
   "loc": "Zwitserland",
   "where": [
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
-  ]
+  ],
+  "note": "Vrouwen in dezelfde periode; zenderstatus geldt voor de mannen."
  },
  {
   "id": "tour-de-france-2027-07-02",
@@ -791,7 +940,8 @@
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "ard", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "Grand Départ in Schotland, rustdag op 5 juli. In 2026 ook op ARD."
+  "note": "Grand Départ in Schotland, rustdag op 5 juli. In 2026 ook op ARD.",
+  "rest": ["2027-07-05", "2027-07-12", "2027-07-19"]
  },
  {
   "id": "tour-de-france-femmes-2027-07-30",
@@ -839,6 +989,20 @@
   ]
  },
  {
+  "id": "tour-of-britain-vrouwen-2027-08-11",
+  "name": "Tour of Britain vrouwen",
+  "start": "2027-08-11",
+  "end": "2027-08-15",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "v",
+  "loc": "Verenigd Koninkrijk",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
+ },
+ {
   "id": "hamburg-cyclassics-2027-08-15",
   "name": "Hamburg Cyclassics",
   "start": "2027-08-15",
@@ -864,6 +1028,20 @@
   "where": [
     {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "classic-lorient-vrouwen-2027-08-21",
+  "name": "Classic Lorient Agglomération vrouwen",
+  "start": "2027-08-21",
+  "end": "2027-08-21",
+  "disc": "weg",
+  "cat": "klassieker",
+  "gender": "v",
+  "loc": "Frankrijk",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
  {
@@ -965,6 +1143,20 @@
   ]
  },
  {
+  "id": "romandie-vrouwen-2027-09-10",
+  "name": "Ronde van Romandië vrouwen",
+  "start": "2027-09-10",
+  "end": "2027-09-12",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "v",
+  "loc": "Zwitserland",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
+  ]
+ },
+ {
   "id": "gp-montreal-2027-09-12",
   "name": "GP Montréal",
   "start": "2027-09-12",
@@ -1021,6 +1213,20 @@
   "where": [
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+  ]
+ },
+ {
+  "id": "tour-of-chongming-2027-10-12",
+  "name": "Tour of Chongming Island vrouwen",
+  "start": "2027-10-12",
+  "end": "2027-10-14",
+  "disc": "weg",
+  "cat": "etappe",
+  "gender": "v",
+  "loc": "China",
+  "where": [
+    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  }
  ]

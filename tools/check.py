@@ -59,6 +59,10 @@ def check(doc):
                 errs.append(f"{p}: starts.at moet JJJJ-MM-DDTUU:MM zijn")
             elif not (r["start"] <= s["at"][:10] <= r["end"]):
                 errs.append(f"{p}: start valt buiten de koers")
+    for r in races:
+        for day in r.get("rest", []):
+            if not DATE.match(str(day)) or not (r.get("start", "") <= day <= r.get("end", "")):
+                errs.append(f"{r.get('id', '?')}: rustdag {day} valt niet binnen de koers")
     ordered = [r["start"] for r in races]
     if ordered != sorted(ordered):
         errs.append("races staan niet op volgorde van startdatum")
