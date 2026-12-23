@@ -407,8 +407,8 @@
   "gender": "mv",
   "loc": "Lille, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart", "chk": "2026-12-23"}
   ],
   "note": "Live bij Sporza; in Nederland via HBO Max.",
   "starts": [{"at": "2027-02-07T13:45", "label": "vrouwen"}, {"at": "2027-02-07T15:00", "label": "mannen"}],
@@ -425,8 +425,8 @@
   "gender": "mv",
   "loc": "Sint-Niklaas, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart", "chk": "2026-12-23"}
   ],
   "note": "Live bij Sporza; in Nederland via HBO Max.",
   "starts": [{"at": "2027-02-13T13:45", "label": "vrouwen"}, {"at": "2027-02-13T15:00", "label": "mannen"}],
@@ -442,8 +442,8 @@
   "gender": "mv",
   "loc": "Brussel, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart", "chk": "2026-12-23"}
   ],
   "note": "Live bij Sporza; in Nederland via HBO Max.",
   "starts": [{"at": "2027-02-14T13:45", "label": "vrouwen"}, {"at": "2027-02-14T15:00", "label": "mannen"}],
@@ -474,8 +474,8 @@
   "gender": "mv",
   "loc": "Oostmalle, België",
   "where": [
-    {"svc": "sporza", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "check", "src": "Talent Cycling en Kopstart noemen geen tv", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "check", "src": "Talent Cycling en Kopstart noemen geen tv", "chk": "2026-12-23"}
   ],
   "note": "Zenders nog niet bekend.",
   "starts": [{"at": "2027-02-21T13:45", "label": "vrouwen"}, {"at": "2027-02-21T15:00", "label": "mannen"}],
@@ -524,11 +524,11 @@
   "loc": "Italië",
   "where": [
     {"svc": "rtl", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
+    {"svc": "sporza", "st": "verwacht", "src": "2026 bij Sporza (Domestique, Sporza-bericht)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "In 2026 gratis bij RTL tvi (BE). Bij Sporza niet bevestigd. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
+  "note": "In 2026 gratis bij RTL tvi (BE) en ook bij Sporza. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "parijs-nice-2027-03-07",
@@ -540,9 +540,9 @@
   "gender": "m",
   "loc": "Frankrijk",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "vast", "src": "VRT/EBU: rechten ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "rtbf", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "rtbf", "st": "verwacht", "src": "EBU 19-10-2026: NOS en RTBF houden ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "ftv", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
@@ -558,7 +558,7 @@
   "gender": "m",
   "loc": "Italië",
   "where": [
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "In 2026 op de Eurosport-kanalen."
@@ -588,7 +588,7 @@
   "loc": "Italië",
   "where": [
     {"svc": "vtm", "st": "verwacht", "src": "Focus-WTV (bij VTM vanaf 2025); WielerFlits zenderoverzicht seizoen 2025", "chk": "2026-12-23"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "In België bij VTM, niet bij Sporza (zo ook in 2026). Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
@@ -678,7 +678,7 @@
   "loc": "België",
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"}
   ],
   "note": "Flanders Classics. In 2026 ook op Eurosport. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
@@ -694,7 +694,7 @@
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"}
   ],
   "note": "In 2026 live van start tot finish bij Sporza; ook bij NOS."
  },
@@ -708,7 +708,7 @@
   "gender": "m",
   "loc": "Spanje",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -722,9 +722,9 @@
   "gender": "mv",
   "loc": "Frankrijk",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "vast", "src": "VRT/EBU: rechten ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "EBU 19-10-2026: NOS en RTBF houden ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "Sporza heeft langlopende ASO-rechten. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
@@ -739,9 +739,9 @@
   "gender": "mv",
   "loc": "Nederland",
   "where": [
-    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "nos", "st": "verwacht", "src": "2026 bij de NOS (Domestique)", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
+    {"svc": "sporza", "st": "verwacht", "src": "2026 bij VRT (Domestique)", "chk": "2026-12-23"}
   ],
   "note": "Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
@@ -755,7 +755,7 @@
   "gender": "mv",
   "loc": "België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "vast", "src": "VRT/EBU: rechten ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
@@ -771,9 +771,9 @@
   "gender": "mv",
   "loc": "België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "vast", "src": "VRT/EBU: rechten ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "EBU 19-10-2026: NOS en RTBF houden ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -787,15 +787,15 @@
   "gender": "m",
   "loc": "Zwitserland",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
  {
   "id": "eschborn-frankfurt-2027-05-02",
   "name": "Eschborn–Frankfurt",
-  "start": "2027-05-02",
-  "end": "2027-05-02",
+  "start": "2027-05-01",
+  "end": "2027-05-01",
   "disc": "weg",
   "cat": "klassieker",
   "gender": "m",
@@ -803,7 +803,8 @@
   "where": [
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
-  ]
+  ],
+  "note": "Op zaterdag 1 mei. De UCI-kalender noemde eerst 2 mei; volgens organisator ASO was dat een fout."
  },
  {
   "id": "burgos-vrouwen-2027-05-06",
@@ -875,7 +876,7 @@
   "gender": "m",
   "loc": "Frankrijk",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "vast", "src": "VRT/EBU: rechten ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
@@ -905,7 +906,7 @@
   "gender": "m",
   "loc": "Denemarken",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -919,7 +920,7 @@
   "gender": "mv",
   "loc": "Zwitserland",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "Vrouwen in dezelfde periode; zenderstatus geldt voor de mannen."
@@ -935,11 +936,11 @@
   "loc": "Start in Edinburgh",
   "kind": "tour",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "vast", "src": "VRT/EBU: rechten ASO-koersen t/m 2032", "chk": "2026-12-23"},
+    {"svc": "nos", "st": "verwacht", "src": "EBU 19-10-2026: NOS en RTBF houden ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "ard", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "ard", "st": "verwacht", "src": "Netzwelt: Tour 2027 bij ARD, ZDF en Eurosport", "chk": "2026-12-23"}
   ],
   "note": "Grand Départ in Schotland, rustdag op 5 juli. In 2026 ook op ARD.",
   "rest": ["2027-07-05", "2027-07-12", "2027-07-19"]
@@ -985,7 +986,7 @@
   "gender": "m",
   "loc": "Polen",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -1027,8 +1028,8 @@
   "gender": "m",
   "loc": "België en Nederland",
   "where": [
-    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "sporza", "st": "verwacht", "src": "2026 live bij Sporza (Domestique, Sporza-bericht)", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"}
   ]
  },
  {
@@ -1055,7 +1056,7 @@
   "gender": "m",
   "loc": "Frankrijk",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -1070,8 +1071,8 @@
   "loc": "Sallanches, Haute-Savoie",
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "WielerFlits 19-12: publieke omroepen houden het WK", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: WK wielrennen live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "Sporza heeft de WK-rechten tot 2031."
@@ -1087,8 +1088,8 @@
   "loc": "Haute-Savoie",
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "WielerFlits 19-12: publieke omroepen houden het WK", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: WK wielrennen live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "Tijdrit elite vrouwen en mannen op woensdag 1 september, Annecy–Doussard."
@@ -1104,11 +1105,11 @@
   "loc": "Santiago de Compostela → Madrid",
   "kind": "vuelta",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "sporza", "st": "vast", "src": "VRT/EBU: rechten ASO-koersen t/m 2032", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "NOS toont de Vuelta sinds 2026 niet meer. In 2026 wel gratis op Joyn."
+  "note": "NOS toont de Vuelta sinds 2026 niet meer. In 2026 wel gratis op Joyn. Sporza zond in 2026 acht bergritten uit."
  },
  {
   "id": "wk-wegrit-vrouwen-2027-09-05",
@@ -1121,8 +1122,8 @@
   "loc": "Haute-Savoie",
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "nos", "st": "verwacht", "src": "WielerFlits 19-12: publieke omroepen houden het WK", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: WK wielrennen live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "Sporza heeft de WK-rechten tot 2031."
@@ -1137,7 +1138,7 @@
   "gender": "m",
   "loc": "Canada",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -1165,7 +1166,7 @@
   "gender": "m",
   "loc": "Canada",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -1194,9 +1195,9 @@
   "gender": "m",
   "loc": "Italië",
   "where": [
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "sporza", "st": "verwacht", "src": "2026 bij VRT (Domestique)", "chk": "2026-12-23"}
   ]
  },
  {
@@ -1209,7 +1210,7 @@
   "gender": "m",
   "loc": "China",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery 27-1-2026: elke (Women's) WorldTour-koers live in 2026", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
