@@ -28,8 +28,8 @@
   "gender": "mv",
   "loc": "Loenhout, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"}
   ],
   "note": "Live bij Sporza; in Nederland via HBO Max.",
   "starts": [{"at": "2026-12-23T13:45", "label": "vrouwen"}, {"at": "2026-12-23T15:00", "label": "mannen"}],
@@ -45,7 +45,7 @@
   "gender": "mv",
   "loc": "Heusden-Zolder, België",
   "where": [
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"}
   ],
   "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland via HBO Max.",
   "starts": [{"at": "2026-12-25T13:40", "label": "vrouwen"}, {"at": "2026-12-25T15:10", "label": "mannen"}],
@@ -63,9 +63,9 @@
   "starts": [{"at": "2026-12-26T13:40", "label": "vrouwen"}, {"at": "2026-12-26T15:10", "label": "mannen"}],
   "timeText": "vrouwen 13:40 · mannen 15:10",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "nos", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "vast", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
   "note": "Live bij Sporza en de NOS; ook op Eurosport 1 en HBO Max."
@@ -82,11 +82,12 @@
   "starts": [{"at": "2026-12-27T13:40", "label": "vrouwen"}, {"at": "2026-12-27T15:10", "label": "mannen"}],
   "timeText": "vrouwen 13:40 · mannen 15:10",
   "where": [
-    {"svc": "nos", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "vast", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "rtbf", "st": "vast", "src": "RTBF Actus: live op Tipik en Auvio", "chk": "2026-12-23"}
   ],
-  "note": "Niet live bij Sporza. In België alleen betaald (Play Sports, Pickx+). In Nederland live bij de NOS, Eurosport 1 en HBO Max."
+  "note": "Niet live bij Sporza, wel bij RTBF Tipik en Auvio. Verder in België betaald (Play Sports, Pickx+). In Nederland live bij de NOS, Eurosport 1 en HBO Max."
  },
  {
   "id": "wereldbeker-besancon-2026-12-29",
@@ -100,9 +101,9 @@
   "starts": [{"at": "2026-12-29T13:40", "label": "vrouwen"}, {"at": "2026-12-29T15:10", "label": "mannen"}],
   "timeText": "vrouwen 13:40 · mannen 15:10",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "nos", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "vast", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
   "note": "Live bij Sporza en de NOS; ook op Eurosport 1 en HBO Max."
@@ -117,8 +118,8 @@
   "gender": "mv",
   "loc": "Diegem, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"}
   ],
   "note": "Live bij Sporza; in Nederland via HBO Max.",
   "starts": [{"at": "2026-12-30T18:30", "label": "vrouwen"}, {"at": "2026-12-30T20:00", "label": "mannen"}],
@@ -134,8 +135,8 @@
   "gender": "mv",
   "loc": "Baal, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"}
   ],
   "note": "Live bij Sporza; in Nederland via HBO Max.",
   "starts": [{"at": "2027-01-01T13:45", "label": "vrouwen"}, {"at": "2027-01-01T15:00", "label": "mannen"}],
@@ -151,7 +152,7 @@
   "gender": "mv",
   "loc": "Gullegem, België",
   "where": [
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"}
   ],
   "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland via HBO Max.",
   "starts": [{"at": "2027-01-02T13:40", "label": "vrouwen"}, {"at": "2027-01-02T15:10", "label": "mannen"}],
@@ -167,12 +168,12 @@
   "gender": "mv",
   "loc": "Zonhoven, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Live bij Sporza. In Nederland verwacht bij de NOS en HBO Max.",
+  "note": "Live bij Sporza en via de livestream van de NOS. Verwacht ook op HBO Max.",
   "starts": [{"at": "2027-01-03T13:40", "label": "vrouwen"}, {"at": "2027-01-03T15:10", "label": "mannen"}],
   "timeText": "vrouwen 13:40 · mannen 15:10"
  },
@@ -187,7 +188,7 @@
   "loc": "Bilzen-Hoeselt, België",
   "timeText": "vrouwen za 15:00 · mannen zo 15:15",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"}
   ],
   "note": "Alleen bij Sporza (VRT 1, VRT MAX). Vrouwen elite zaterdag 9 januari, mannen elite zondag 10 januari.",
   "starts": [{"at": "2027-01-09T15:00", "label": "vrouwen"}, {"at": "2027-01-10T15:15", "label": "mannen"}]
@@ -202,10 +203,10 @@
   "gender": "mv",
   "loc": "Gemert-Bakel, Nederland",
   "where": [
-    {"svc": "nos", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "nos", "st": "verwacht", "src": "Talent Cycling, Kopstart; NK 2026 bij NOS online, Eurosport en HBO Max (WielerFlits)", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart; NK 2026 bij NOS online, Eurosport en HBO Max (WielerFlits)", "chk": "2026-12-23"}
   ],
-  "note": "Zenders nog niet bekend.",
+  "note": "Zenders voor 2027 nog niet bevestigd. Vorig jaar bij de NOS (online), Eurosport en HBO Max.",
   "starts": [{"at": "2027-01-10T13:30", "label": "vrouwen"}, {"at": "2027-01-10T15:15", "label": "mannen"}],
   "timeText": "vrouwen 13:30 · mannen 15:15"
  },
@@ -220,7 +221,7 @@
   "gender": "mv",
   "loc": "Otegem, België",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "Kopstart meldt geen tv, eerdere bronnen HBO Max", "chk": "2026-12-23"}
+    {"svc": "hbo", "st": "check", "src": "WielerFlits noemt HBO Max, Kopstart en Talent Cycling geen tv", "chk": "2026-12-23"}
   ],
   "note": "Niet live bij Sporza. Onzeker of er ergens een uitzending is.",
   "starts": [{"at": "2027-01-11T13:45", "label": "vrouwen"}, {"at": "2027-01-11T15:15", "label": "mannen"}],
@@ -236,11 +237,11 @@
   "gender": "mv",
   "loc": "Benidorm, Spanje",
   "where": [
-    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland verwacht bij de NOS en HBO Max.",
+  "note": "In België alleen betaald (Play Sports, Pickx+). In Nederland live via de livestream van de NOS, verwacht ook op HBO Max.",
   "starts": [{"at": "2027-01-17T13:40", "label": "vrouwen"}, {"at": "2027-01-17T15:10", "label": "mannen"}],
   "timeText": "vrouwen 13:40 · mannen 15:10"
  },
@@ -254,9 +255,11 @@
   "gender": "m",
   "loc": "Australië",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "2026 live op HBO Max (In de Leiderstrui)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
-  ]
+  ],
+  "starts": [{"at": "2027-01-19T01:10", "label": "etappe 1"}, {"at": "2027-01-20T01:10", "label": "etappe 2"}, {"at": "2027-01-21T01:10", "label": "etappe 3"}, {"at": "2027-01-22T01:10", "label": "etappe 4"}, {"at": "2027-01-23T01:10", "label": "etappe 5"}, {"at": "2027-01-24T01:10", "label": "etappe 6"}],
+  "timeText": "etappes starten 01:10 's nachts"
  },
  {
   "id": "tour-down-under-vrouwen-2027-01-22",
@@ -270,7 +273,9 @@
   "where": [
     {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
-  ]
+  ],
+  "starts": [{"at": "2027-01-22T02:40", "label": "etappe 1"}, {"at": "2027-01-23T02:40", "label": "etappe 2"}, {"at": "2027-01-24T02:40", "label": "etappe 3"}],
+  "timeText": "etappes starten 02:40 's nachts"
  },
  {
   "id": "wereldbeker-hamme-2027-01-23",
@@ -282,12 +287,12 @@
   "gender": "mv",
   "loc": "Hamme, België",
   "where": [
-    {"svc": "sporza", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "nos", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "sporza", "st": "verwacht", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart", "chk": "2026-12-23"},
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "Volgens de zenderlijsten bij Sporza; Nederland nog niet bekend.",
+  "note": "Live via de livestream van de NOS. Bij Sporza en op HBO Max verwacht.",
   "starts": [{"at": "2027-01-23T13:40", "label": "vrouwen"}, {"at": "2027-01-23T15:10", "label": "mannen"}],
   "timeText": "vrouwen 13:40 · mannen 15:10"
  },
@@ -301,11 +306,11 @@
   "gender": "mv",
   "loc": "Hoogerheide, Nederland",
   "where": [
-    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
   ],
-  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland verwacht bij de NOS en HBO Max.",
+  "note": "In België alleen betaald (Play Sports, Pickx+). Sporza toont een samenvatting. In Nederland live via de livestream van de NOS, verwacht ook op HBO Max.",
   "starts": [{"at": "2027-01-24T13:40", "label": "vrouwen"}, {"at": "2027-01-24T15:10", "label": "mannen"}],
   "timeText": "vrouwen 13:40 · mannen 15:10"
  },
@@ -322,12 +327,13 @@
   "starts": [{"at": "2027-01-30T15:10", "label": "elite vrouwen"}, {"at": "2027-01-31T15:10", "label": "elite mannen"}],
   "timeText": "elite vrouwen za 15:10 · elite mannen zo 15:10",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "nos", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "nos", "st": "vast", "src": "NOS.nl 12-12: alle wereldbekers en WK live via NOS.nl en NOS-app", "chk": "2026-12-23"},
+    {"svc": "joyn", "st": "check", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
+    {"svc": "rtbf", "st": "verwacht", "src": "Talent Cycling, Kopstart, Cyclingnews", "chk": "2026-12-23"}
   ],
-  "note": "Vrijdag 29 januari is de gemengde estafette (12:35). Live bij Sporza; in Nederland verwacht bij HBO Max en de NOS."
+  "note": "Vrijdag 29 januari is de gemengde estafette (12:35). Live bij Sporza en via de livestream van de NOS. Verwacht ook op HBO Max en RTBF Auvio."
  },
  {
   "id": "cadel-evans-vrouwen-2027-01-30",
@@ -339,7 +345,7 @@
   "gender": "v",
   "loc": "Australië",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Organisatie koers: Warner Bros. Discovery, Eurosport en HBO Max", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -353,9 +359,11 @@
   "gender": "m",
   "loc": "Australië",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Organisatie koers: Warner Bros. Discovery, Eurosport en HBO Max", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
-  ]
+  ],
+  "starts": [{"at": "2027-01-31T03:10", "label": "mannen"}],
+  "timeText": "start 03:10 's nachts"
  },
  {
   "id": "parkcross-2027-02-03",
@@ -368,8 +376,8 @@
   "gender": "mv",
   "loc": "Maldegem, België",
   "where": [
-    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"},
-    {"svc": "hbo", "st": "verwacht", "src": "Sporza-kalender, NOS, Ziggo, Talent Cycling", "chk": "2026-12-22"}
+    {"svc": "sporza", "st": "vast", "src": "Sporza-kalender (eerder); Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Talent Cycling, Kopstart, WielerFlits", "chk": "2026-12-23"}
   ],
   "note": "Live bij Sporza; in Nederland via HBO Max.",
   "starts": [{"at": "2027-02-03T13:45", "label": "vrouwen"}, {"at": "2027-02-03T15:00", "label": "mannen"}],
@@ -385,7 +393,7 @@
   "gender": "v",
   "loc": "Verenigde Arabische Emiraten",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "UAE Tour Women 2026 op HBO Max / Discovery+", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -594,7 +602,6 @@
   "cat": "etappe",
   "gender": "m",
   "loc": "Spanje",
-  "unsure": true,
   "where": [
     {"svc": "hbo", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
@@ -609,7 +616,6 @@
   "cat": "klassieker",
   "gender": "m",
   "loc": "België",
-  "unsure": true,
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
@@ -640,7 +646,6 @@
   "cat": "klassieker",
   "gender": "m",
   "loc": "België",
-  "unsure": true,
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
@@ -656,7 +661,6 @@
   "cat": "klassieker",
   "gender": "mv",
   "loc": "België",
-  "unsure": true,
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
@@ -672,7 +676,6 @@
   "cat": "klassieker",
   "gender": "mv",
   "loc": "België",
-  "unsure": true,
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
@@ -704,7 +707,6 @@
   "cat": "etappe",
   "gender": "m",
   "loc": "Spanje",
-  "unsure": true,
   "where": [
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
@@ -736,7 +738,6 @@
   "cat": "klassieker",
   "gender": "mv",
   "loc": "Nederland",
-  "unsure": true,
   "where": [
     {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
@@ -1082,16 +1083,15 @@
   "end": "2027-09-01",
   "disc": "weg",
   "cat": "wk",
-  "gender": "m",
+  "gender": "mv",
   "loc": "Haute-Savoie",
-  "unsure": true,
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "nos", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "Datum uit de WK-planning; het programma per categorie volgt."
+  "note": "Tijdrit elite vrouwen en mannen op woensdag 1 september, Annecy–Doussard."
  },
  {
   "id": "vuelta-a-espana-2027-09-04",
@@ -1136,7 +1136,6 @@
   "cat": "klassieker",
   "gender": "m",
   "loc": "Canada",
-  "unsure": true,
   "where": [
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
@@ -1165,7 +1164,6 @@
   "cat": "klassieker",
   "gender": "m",
   "loc": "Canada",
-  "unsure": true,
   "where": [
     {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
