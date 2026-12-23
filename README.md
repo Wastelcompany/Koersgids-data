@@ -29,7 +29,7 @@ en valt terug op de kopie die in de app zit.
 
 | veld | betekenis |
 |---|---|
-| `svc` | `sporza`, `joyn`, `nos`, `hbo`, `ard`, `rtl`, `rtbf`, `ftv` |
+| `svc` | `sporza`, `vtm`, `joyn`, `nos`, `hbo`, `ard`, `rtl`, `rtbf`, `ftv` |
 | `st` | `vast` (in het programma van de zender of de kalender), `verwacht` (alleen zenderlijsten of zoals vorig jaar), `check` (nog niet bekend) |
 | `src` | waar het vandaan komt |
 | `chk` | datum waarop het is nagekeken |

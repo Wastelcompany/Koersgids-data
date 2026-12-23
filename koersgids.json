@@ -587,11 +587,11 @@
   "gender": "mv",
   "loc": "Italië",
   "where": [
+    {"svc": "vtm", "st": "verwacht", "src": "Focus-WTV (bij VTM vanaf 2025); WielerFlits zenderoverzicht seizoen 2025", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "sporza", "st": "check", "src": "focus-wtv: VTM zendt Milaan-Sanremo uit vanaf 2025", "chk": "2026-12-23"}
+    {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
-  "note": "In België sinds 2025 bij VTM, niet bevestigd bij Sporza. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
+  "note": "In België bij VTM, niet bij Sporza (zo ook in 2026). Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "volta-a-catalunya-2027-03-22",
@@ -647,6 +647,7 @@
   "gender": "m",
   "loc": "België",
   "where": [
+    {"svc": "vtm", "st": "vast", "src": "DPG Media via Focus-WTV: bij VTM t/m de editie van 2027", "chk": "2026-12-23"},
     {"svc": "hbo", "st": "verwacht", "src": "WielerFlits 2026: live op Eurosport en HBO Max", "chk": "2026-12-23"}
   ],
   "note": "In België live bij VTM (deal tot en met 2027), niet bij Sporza. In 2026 ook op Eurosport en HBO Max, vanaf 16:00."

@@ -2,7 +2,7 @@
 """Controleert koersgids.json: schema, datums, statussen en unieke ids. Exit 1 bij een fout."""
 import json, re, sys, datetime
 
-SERVICES = {"sporza", "joyn", "nos", "hbo", "ard", "rtl", "rtbf", "ftv"}
+SERVICES = {"sporza", "vtm", "joyn", "nos", "hbo", "ard", "rtl", "rtbf", "ftv"}
 STATUS = {"vast", "verwacht", "check"}
 DISC = {"weg", "veld"}
 GENDER = {"m", "v", "mv"}
