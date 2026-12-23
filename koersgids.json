@@ -271,7 +271,7 @@
   "gender": "v",
   "loc": "Australië",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ],
   "starts": [{"at": "2027-01-22T02:40", "label": "etappe 1"}, {"at": "2027-01-23T02:40", "label": "etappe 2"}, {"at": "2027-01-24T02:40", "label": "etappe 3"}],
@@ -459,7 +459,7 @@
   "gender": "m",
   "loc": "Verenigde Arabische Emiraten",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "RCS-rechten bij Eurosport/HBO Max t/m minstens 2029 (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -492,7 +492,7 @@
   "loc": "België",
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "WielerFlits zenderoverzicht seizoen 2025: Eurosport en HBO Max", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ],
   "note": "Flanders Classics zit tot 2031 bij VRT/Sporza."
@@ -509,7 +509,7 @@
   "where": [
     {"svc": "sporza", "st": "vast", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "rtbf", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "hbo", "st": "verwacht", "src": "WielerFlits zenderoverzicht seizoen 2025: Eurosport en HBO Max", "chk": "2026-12-23"}
   ],
   "note": "Flanders Classics zit tot 2031 bij VRT/Sporza. In 2026 ook op RTBF La Une."
  },
@@ -573,7 +573,7 @@
   "gender": "v",
   "loc": "Italië",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -589,9 +589,9 @@
   "where": [
     {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "sporza", "st": "check", "src": "focus-wtv: VTM zendt Milaan-Sanremo uit vanaf 2025", "chk": "2026-12-23"}
   ],
-  "note": "In 2026 op Eurosport. Bij Sporza niet bevestigd. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
+  "note": "In België sinds 2025 bij VTM, niet bevestigd bij Sporza. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
  },
  {
   "id": "volta-a-catalunya-2027-03-22",
@@ -618,9 +618,9 @@
   "loc": "België",
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "hbo", "st": "verwacht", "src": "WielerFlits zenderoverzicht seizoen 2025: Eurosport en HBO Max", "chk": "2026-12-23"}
   ],
-  "note": "Flanders Classics, dus Sporza verwacht."
+  "note": "Flanders Classics, dus Sporza verwacht. Officiële naam in 2027: Ronde van Brugge."
  },
  {
   "id": "classic-brugge-vrouwen-2027-03-25",
@@ -633,7 +633,7 @@
   "loc": "België",
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "Flanders Classics, rechten bij VRT", "chk": "2026-12-23"},
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -647,10 +647,9 @@
   "gender": "m",
   "loc": "België",
   "where": [
-    {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "hbo", "st": "verwacht", "src": "WielerFlits 2026: live op Eurosport en HBO Max", "chk": "2026-12-23"}
   ],
-  "note": "Flanders Classics. In 2026 stond hij ook bij Eurosport; Sporza-uitzending niet bevestigd."
+  "note": "In België live bij VTM (deal tot en met 2027), niet bij Sporza. In 2026 ook op Eurosport en HBO Max, vanaf 16:00."
  },
  {
   "id": "gent-wevelgem-2027-03-28",
@@ -663,9 +662,9 @@
   "loc": "België",
   "where": [
     {"svc": "sporza", "st": "verwacht", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "hbo", "st": "verwacht", "src": "WielerFlits zenderoverzicht seizoen 2025: Eurosport en HBO Max", "chk": "2026-12-23"}
   ],
-  "note": "Flanders Classics, dus Sporza verwacht. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen."
+  "note": "Flanders Classics, dus Sporza verwacht. Vrouwen dezelfde dag; zenderstatus geldt voor de mannen. Officiële naam in 2027: In Flanders Fields."
  },
  {
   "id": "dwars-door-vlaanderen-2027-03-31",
@@ -815,7 +814,7 @@
   "gender": "v",
   "loc": "Spanje",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -846,7 +845,7 @@
   "gender": "v",
   "loc": "Spanje",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -861,7 +860,7 @@
   "loc": "Italië",
   "kind": "giro",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -891,7 +890,7 @@
   "gender": "v",
   "loc": "Denemarken",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -955,9 +954,9 @@
   "loc": "Frankrijk",
   "kind": "tour",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "nos", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
-    {"svc": "sporza", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
+    {"svc": "hbo", "st": "verwacht", "src": "2026: NOS, Sporza en Eurosport (WielerFlits 1-8-2026), HBO Max (Ziggo)", "chk": "2026-12-23"},
+    {"svc": "nos", "st": "verwacht", "src": "2026: NOS, Sporza en Eurosport (WielerFlits 1-8-2026), HBO Max (Ziggo)", "chk": "2026-12-23"},
+    {"svc": "sporza", "st": "verwacht", "src": "2026: NOS, Sporza en Eurosport (WielerFlits 1-8-2026), HBO Max (Ziggo)", "chk": "2026-12-23"}
   ]
  },
  {
@@ -999,7 +998,7 @@
   "gender": "v",
   "loc": "Verenigd Koninkrijk",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -1041,7 +1040,7 @@
   "gender": "v",
   "loc": "Frankrijk",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -1151,7 +1150,7 @@
   "gender": "v",
   "loc": "Zwitserland",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  },
@@ -1180,7 +1179,7 @@
   "loc": "Spanje",
   "kind": "vuelta",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "rechten en uitzendingen 2026", "chk": "2026-12-17"}
   ]
  },
@@ -1223,7 +1222,7 @@
   "gender": "v",
   "loc": "China",
   "where": [
-    {"svc": "hbo", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"},
+    {"svc": "hbo", "st": "verwacht", "src": "Warner Bros. Discovery: hele Women's WorldTour (Velora Cycling)", "chk": "2026-12-23"},
     {"svc": "joyn", "st": "check", "src": "UCI-kalender Women's WorldTour 2027", "chk": "2026-12-23"}
   ]
  }
